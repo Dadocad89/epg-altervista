@@ -49,11 +49,9 @@ from urllib.parse import quote
 M3U_URL = "https://inthemix.altervista.org/tv.m3u"
 EPG_URL_BASE = "https://raw.githubusercontent.com/dadocadavero-debug/epg-altervista/main/epg.xml"
 
-# Cache-busting EPG revision for Fermata Auto.  Playlist and XMLTV are
-# generated together, and each scheduled regeneration gets a new EPG URL.
-# This avoids continuing to reuse a cached September version of epg.xml.
-FERMATA_EPG_REV = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
-EPG_URL = f"{EPG_URL_BASE}?v={FERMATA_EPG_REV}"
+# Fermata stores the first EPG URL in its preferences. Keep it permanent
+# so future playlist refreshes do not depend on changing query strings.
+EPG_URL = EPG_URL_BASE
 LOGO_SOURCE_URL = "https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvitaplus.m3u"
 
 OUT_M3U = Path("tv_epg.m3u")
@@ -1556,14 +1554,31 @@ def run_update():
             f"XMLTV contiene ancora {len(bad_pipe_icons)} icon URI concatenate con '|'."
         )
 
-    # Core sanity.
-    core_ok = 0
-    for b, (cand, _) in zip(blocks, matches):
-        if stripped_norm(b.name) in CORE_NAMES and cand:
-            core_ok += 1
-    if core_ok < 5:
+    # Validate actual output times, not just source metadata or channel IDs.
+    # Preserve the last good publication if coverage collapses.
+    validation_now = datetime.now(timezone.utc)
+    live_ids = set()
+    for programme in epg_root.findall("programme"):
+        start = parse_xmltv_time(programme.get("start", ""))
+        stop = parse_xmltv_time(programme.get("stop", ""))
+        if start is not None and stop is not None and start <= validation_now < stop:
+            live_ids.add(programme.get("channel"))
+
+    live_tracks = sum(
+        1 for cand, stable_id in matches if cand and stable_id in live_ids
+    )
+    live_core = {
+        stripped_norm(block.name)
+        for block, (cand, stable_id) in zip(blocks, matches)
+        if cand and stable_id in live_ids and stripped_norm(block.name) in CORE_NAMES
+    }
+    # Reuse the existing minimum of 30 mapped channels and 5 national
+    # channels, but require programmes actually on air at validation time.
+    if live_tracks < 30 or len(live_core) < 5:
         raise RuntimeError(
-            f"Guide nazionali fondamentali insufficienti: {core_ok}/6."
+            f"EPG non attuale: {live_tracks}/{len(blocks)} canali in onda; "
+            f"nazionali fondamentali {len(live_core)}/{len(CORE_NAMES)}. "
+            "Output precedente mantenuto."
         )
 
     # Every channel gets a logo.
@@ -1585,6 +1600,9 @@ def run_update():
         f"Canali con guida reale/fresca: {matched}",
         f"EPG channel IDs: {len(output_epg_ids)}",
         f"Programmi XMLTV: {len(epg_root.findall('programme'))}",
+        f"Canali con programma in onda al controllo: {live_tracks}/{len(blocks)}",
+        f"Canali nazionali fondamentali in onda: {len(live_core)}/{len(CORE_NAMES)}",
+        f"Controllo temporale UTC: {validation_now.isoformat(timespec='seconds')}",
         "",
         "COPERTURA PER CATEGORIA",
     ]
