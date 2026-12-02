@@ -2,7 +2,7 @@ import re
 from pathlib import Path
 
 PLAYLIST = Path("tv_epg.m3u")
-EPG_URL = "https://raw.githubusercontent.com/dadocadavero-debug/epg-altervista/main/epg.xml"
+EPG_URL = "https://raw.githubusercontent.com/Dadocad89/epg-altervista/main/epg.xml"
 
 # Nome visualizzato nella M3U -> tvg-id da usare.
 # Le varianti/backup condividono lo stesso EPG del canale principale.

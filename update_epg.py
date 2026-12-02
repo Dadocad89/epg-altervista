@@ -47,7 +47,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 M3U_URL = "https://inthemix.altervista.org/tv.m3u"
-EPG_URL_BASE = "https://raw.githubusercontent.com/dadocadavero-debug/epg-altervista/main/epg.xml"
+EPG_URL_BASE = "https://raw.githubusercontent.com/Dadocad89/epg-altervista/main/epg.xml"
 
 # Fermata stores the first EPG URL in its preferences. Keep it permanent
 # so future playlist refreshes do not depend on changing query strings.
@@ -1416,7 +1416,7 @@ def run_update():
         "tv",
         {
             "generator-info-name": "davide-epg-playlist-sync",
-            "generator-info-url": "https://github.com/dadocadavero-debug/epg-altervista",
+            "generator-info-url": "https://github.com/Dadocad89/epg-altervista",
         },
     )
 
