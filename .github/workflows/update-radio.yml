@@ -1,0 +1,40 @@
+name: Aggiorna EPG Radio
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-radio
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Installa Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rigenera EPG radio
+        run: python update_radio_epg.py
+
+      - name: Salva EPG radio aggiornato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radio-lazio/epg.xml
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica EPG radio da salvare"
+            exit 0
+          fi
+          git commit -m "Aggiorna EPG radio"
+          git push
