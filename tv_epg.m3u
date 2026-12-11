@@ -22,7 +22,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 #EXTINF:-1 tvg-id="dv.skysportf1-it.94ff5126" group-title="Sport" tvg-logo="https://videoplatform.sky.it/logo/1600160831204_png.png" tvg-chno="11" channel-number="11",Sky Sport (non sempre attivo)
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
-#EXTINF:-1 tvg-id="dv.sport-1.ddc92941" tvg-name="" tvg-logo="https://antexplus.cz/wp-content/uploads/Sport1-logo-.png" group-title="Sport" tvg-chno="12" channel-number="12",SPORT 1
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://antexplus.cz/wp-content/uploads/Sport1-logo-.png" group-title="Sport" tvg-chno="12" channel-number="12",SPORT 1
 https://antik.zappr.stream/test_sport1_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://antexplus.cz/wp-content/uploads/sport2_cz.png" group-title="Sport" tvg-chno="13",SPORT 2
 https://antik.zappr.stream/test_sport_2/playlist.m3u8
@@ -133,7 +133,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forc
 #EXTINF:-1 tvg-name="Turbo" tvg-id="dv.motor-trend-it.501e8804" channel-id="IT900004Y5" tvg-logo="https://images.cdn.prd.api.discomax.com/652e/a5aaeab1bd2f.png" tvg-chno="59" group-title="Discovery",Turbo
 #EXTVLCOPT:http-referrer=https://discoveryturbo.it/
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1 tvg-name="Sport Italia" tvg-id="dv.sportitalia-it.086c3872" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA2200010O1_20240313T073324SQUARE.png" tvg-chno="60" group-title="Sport",Sport Italia
+#EXTINF:-1 tvg-name="Sport Italia" tvg-id="sportitalia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA2200010O1_20240313T073324SQUARE.png" tvg-chno="60" group-title="Sport",Sport Italia
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 channel-id="ITBC4700002CO" tvg-id="dv.solocalcio-it-it.42f82b85" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700002CO_20230412T042559SQUARE.png_20230412042559.png" tvg-chno="61" group-title="Sport",Solocalcio
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
@@ -475,7 +475,7 @@ https://streamcdng1-421b2081187a40368f24e4fb496bfc26.msvdn.net/channel4/manifest
 https://9b7788ca.wurl.com/U2Ftc3VuZy1pdF9TcG9ydEZhY2VfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.it-juventus-play-be.cb2ee934" group-title="Sport" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e17ab6db-7f70-4523-8c8c-4f7f919f04e7-width300-quality90.png",Juventus Play
 https://amg27604-amg27604c3-amgplt0148.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c3-amgplt0148/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/inter-tv-it.png" tvg-id="dv.intertv-it.24eaa77b" group-title="Sport",Inter TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/inter-tv-it.png" group-title="Sport",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 tvg-id="dv.it-inter-24-7-be.eda54c0a" group-title="Sport" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/bb49ed71-bf84-480e-9336-4cfaba55d253-width200-quality90.png",INTER 24/7
 https://amg27604-amg27604c2-amgplt0148.playout.now3.amagi.tv/playlist/amg27604-amg27604c2-amgplt0148/playlist.m3u8
@@ -890,7 +890,7 @@ https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJ
 https://link.api.eu.theplatform.com/s/PR1GhC/2gLXeKWBkATm
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raiyoyo.png" tvg-id="dv.rai-yoyo.e1a3725d" group-title="Estero",Rai YoYo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/3cc83a3f-8c0a-4f6e-9fcf-6e904ad3b7dc_W90.png" tvg-id="dv.raiscuola-it.3270e9e9" group-title="Estero",Rai Scuola Europa
+#EXTINF:-1 tvg-logo="http://dtil.tmsimg.com/assets/s102112_ll_h15_ab.png?w=360&h=270" tvg-id="dv.raiscuola-it.3270e9e9" group-title="Estero",Rai Scuola Europa
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raistoria.png" tvg-id="dv.raistoria-it.c0aa556f" group-title="Estero",Rai Storia Europa
 https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
@@ -916,9 +916,9 @@ https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 #EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rete%20Italia" group-title="Estero",Rete Italia
 https://d3k8wzt41aflvx.cloudfront.net/RETEITALIATV/Live.m3u8
-#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RSI%20LA1%20%28VPN%20Svizzera%29" tvg-id="dv.rsi-la-1-ch.0f14e84d" group-title="Estero",RSI LA1 (VPN Svizzera)
+#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RSI%20LA1%20%28VPN%20Svizzera%29" group-title="Estero",RSI LA1 (VPN Svizzera)
 https://viamotionhsi.netplus.ch/live/eds/rsila1hd/browser-HLS8/rsila1hd.m3u8
-#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RSI%20LA2%20%28VPN%20Svizzera%29" tvg-id="dv.rsi-la-2-ch.d3345a3e" group-title="Estero",RSI LA2 (VPN Svizzera)
+#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RSI%20LA2%20%28VPN%20Svizzera%29" group-title="Estero",RSI LA2 (VPN Svizzera)
 https://viamotionhsi.netplus.ch/live/eds/rsila2hd/browser-HLS8/rsila2hd.m3u8
 
 
@@ -965,7 +965,7 @@ https://tgrveneto-dash-live.akamaized.net/dash/live/2025616/tgrveneto/manifest.m
 #EXTINF:-1 group-title="Regionali" tvg-logo="https://i1.wp.com/livornopress.it/wp-content/uploads/2021/11/TGR_logo.jpg",TGR Valle d'Aosta
 https://tgrvaldaosta-dash-live.akamaized.net/dash/live/2025615/tgrvaldaosta/manifest.mpd
 
-#EXTINF:-1 tvg-id="dv.telelombardia.61def6ac" group-title="Regionali" tvg-logo="https://www.mediapason.it/wp-content/uploads/2016/09/lLOGO-TL-MENU.png",Telelombardia
+#EXTINF:-1 group-title="Regionali" tvg-logo="https://www.mediapason.it/wp-content/uploads/2016/09/lLOGO-TL-MENU.png",Telelombardia
 https://cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/playlist.m3u8
 #EXTINF:-1 group-title="Regionali" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Telecity%20lombardia",Telecity lombardia
 https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
@@ -979,7 +979,7 @@ https://streamcdnf31-3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S64637685/c
 https://5db313b643fd8.streamlock.net/piuvallitv/piuvallitv/playlist.m3u8
 #EXTINF:-1 group-title="Regionali" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Teleboario",Teleboario
 https://router.xdevel.com/video0s976425-1205/stream/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="dv.teleticino.976f45b9" group-title="Regionali" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/e8eea777-c5d5-4c29-bb34-17f1ea69d694_W90.png",TeleTicino
+#EXTINF:-1 tvg-id="dv.teleticino.976f45b9" group-title="Regionali" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=TeleTicino",TeleTicino
 https://vstream-cdn.ch/hls/teleticino.m3u8
 #EXTINF:-1 tvg-logo="http://odmsto.com/uploads/tv_image/sm/gs-channel-95-retereggio.png" group-title="Regionali",GS Channel - TMC
 https://rst2.saiuzwebnetwork.it:8081/retereggio/tracks-v1a1/mono.ts.m3u8
@@ -1003,7 +1003,7 @@ https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/chunklist_w9233
 https://nrvideo1.newradio.it:1936/desxcerbht/desxcerbht/chunklist_w566195533.m3u8
 #EXTINF:-1 tvg-id="enjoy tv" tvg-name="Enjoy Tv" tvg-logo="http://odmsto.com/uploads/tv_image/sm/enjoy-tv.jpg" group-title="Regionali",Enjoy Tv
 https://rst.saiuzwebnetwork.it:8081/enjoytv/index.m3u8
-#EXTINF:-1 tvg-id="dv.italia2-tv.9b51cad9" tvg-name="Italia2 Tv" tvg-logo="http://odmsto.com/uploads/tv_image/sm/italia2-tv.png" group-title="Regionali",Italia2 Tv
+#EXTINF:-1 tvg-id="italia2 tv" tvg-name="Italia2 Tv" tvg-logo="http://odmsto.com/uploads/tv_image/sm/italia2-tv.png" group-title="Regionali",Italia2 Tv
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvdream.net/img/etv-rete7.png" group-title="Regionali",E'Tv Rete7
 https://live.ipstream.it/etv/etv.stream/chunklist_w869612369.m3u8
