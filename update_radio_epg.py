@@ -30,6 +30,17 @@ def fmt(dt):
     return dt.strftime("%Y%m%d%H%M%S +0100")
 
 
+def normalize_end(start, end):
+    """La fonte a volte ancora endDate al primo giorno del palinsesto:
+    se la fine non è dopo l'inizio, riusa la sua ora sul giorno giusto."""
+    if end > start:
+        return end
+    candidate = datetime.combine(start.date(), end.time(), tzinfo=start.tzinfo)
+    if candidate <= start:
+        candidate += timedelta(days=1)
+    return candidate
+
+
 def radiosei():
     data = fetch("https://myradioonline.it/radiosei/palinsesto")
     pat = re.compile(
@@ -42,7 +53,7 @@ def radiosei():
     progs = []
     for start_s, name, end_s, desc in pat.findall(data):
         start = datetime.fromisoformat(start_s)
-        end = datetime.fromisoformat(end_s) + timedelta(seconds=1)
+        end = normalize_end(start, datetime.fromisoformat(end_s) + timedelta(seconds=1))
         desc = html.unescape(re.sub(r"<[^>]+>", "", desc)).strip()
         progs.append((start, end, html.unescape(name).strip(), desc))
     progs.sort(key=lambda p: p[0])
