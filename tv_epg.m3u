@@ -26,7 +26,7 @@ https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m
 https://antik.zappr.stream/test_sport1_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://antexplus.cz/wp-content/uploads/sport2_cz.png" group-title="Sport" tvg-chno="13",SPORT 2
 https://antik.zappr.stream/test_sport_2/playlist.m3u8
-#EXTINF:-1 tvg-id="dv.golazo-network.9c1ee04b" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D5FE2064-E664-4725-A0EC-BF43F6CF2A43/3-1x1.png" group-title="Sport" tvg-chno="14",Golazo Network
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D5FE2064-E664-4725-A0EC-BF43F6CF2A43/3-1x1.png" group-title="Sport" tvg-chno="14",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-name="Rai 1" tvg-id="dv.rai1-it.3f79da6d" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473661951374Logo-Rai1.png" tvg-chno="15" channel-number="15" group-title="Rai" mediapolis="2606803",Rai 1 4K
 https://raievent10-dash-live.akamaized.net/dash/live/664000/raievent10/manifest.mpd
@@ -367,7 +367,7 @@ https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manif
 
 #EXTINF:-1 tvg-id="dv.car-city-adventures.88b7e1d4" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2000002D1_20240611T062157SQUARE.png" group-title="Bambini e ragazzi", CAR CITY ADVENTURES
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_content_language=it&ads.rakuten_market=it&ads.xumo_channelId=88883094
-#EXTINF:-1 group-title="Bambini e ragazzi" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT900001A7_20240911T163058SQUARE.png", Mr Bean Animated
+#EXTINF:-1 tvg-id="dv.mr-bean-animated.cb09f83d" group-title="Bambini e ragazzi" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT900001A7_20240911T163058SQUARE.png", Mr Bean Animated
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.pocoyo.55cc4c0b" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700004X4_20240521T042258SQUARE.png" group-title="Bambini e ragazzi", Pocoyo
 https://d37d66hsgwq9qc.cloudfront.net/1080p-it/index.m3u8
@@ -545,7 +545,7 @@ https://d3lljkiqez7zii.cloudfront.net/playlist.m3u8
 https://d1ncbjs1sfvd8z.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/lightning/thats90s00s/Thats%2090s00s%20white%20logo%20transpararent%20bg%20400x200.png" group-title="Musica",That's 90s00s
 https://amg01076-amg01076c19-lg-it-10329.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-lgit/playlist.m3u8
-#EXTINF:-1 tvg-id="dv.vevo-2k.486956df" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" group-title="Musica",Vevo 2K
+#EXTINF:-1 tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Vevo%202K" group-title="Musica",Vevo 2K
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.vevo-70s-80s.6ba79d2b" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1900010JL_20241022T043922SQUARE.png" group-title="Musica",Vevo '70s & '80s
 https://d1n329euzmul63.cloudfront.net/Vevo70sand80s_IT.m3u8
