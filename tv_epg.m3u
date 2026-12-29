@@ -228,10 +228,6 @@ https://a862f5d2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://chili-film-sorrisi-1-it.xiaomi.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-logo="https://www.myplustv.it/wp-content/img_Grafics/Logo/LOGO_CINEMA.png" group-title="Film",Plus Cinema
 https://j78dpbnelq5r-hls-live.mariatvcdn.it/plus/50059bd08562eba8f09669ae8d37d28e.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="" tvg-logo="https://streamer.nexotv.it/i/evgdeRdyaLG1/v1/t_f_webp/evgdeRdyaLG1.jpeg" group-title="Film",Il grande cinema
-https://nexoapp.d-dr.com/api/live/il-grande-cinema/live.m3u8
-#EXTINF:-1 tvg-name="" tvg-logo="https://streamer.nexotv.it/i/esWH66aPtrvN/v1/t_f_webp/esWH66aPtrvN.png" group-title="Film",Tutto Bruce Willis
-https://nexoapp.d-dr.com/api/live/bruce-willis/live.m3u8
 #EXTINF:-1 tvg-id="dv.65253f9881f942000833ccd5.3eef0dc2" tvg-name="Pluto TV Totò" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoPNG.png" group-title="Film",Totò - Pluto
 https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvhorror-it.b8722912" tvg-name="Horror" tvg-logo="https://images.pluto.tv/channels/61c09e3ac210ed0007606620/colorLogoPNG.png" group-title="Film",Horror - Pluto
@@ -344,18 +340,6 @@ https://amg01821-amg01821c18-samsung-it-3198.playouts.now.amagi.tv/1080p/index.m
 https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvviaggi-it.fd55753e" tvg-name="Pluto Tv Viaggi" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoPNG.png" group-title="Documentari", Viaggi - Pluto
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/gWZuSvRmgWUR/v1/t_f_webp/gWZuSvRmgWUR.png" group-title="Documentari",La grande arte
-https://nexoapp.d-dr.com/api/live/la-grande-arte/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/Vag0xOY_-8g5/v1/t_f_webp/Vag0xOY_-8g5.png" group-title="Documentari",House of docs
-https://nexoapp.d-dr.com/api/live/house-of-docs/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/nED7mczjBcNZ/v1/t_f_webp/nED7mczjBcNZ.png" group-title="Documentari",I misteri della fede
-https://nexoapp.d-dr.com/api/live/misteri-fede/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/fMflokbgT-YU/v1/t_f_webp/fMflokbgT-YU.png" group-title="Documentari",Tutto musica
-https://nexoapp.d-dr.com/api/live/tutto-musica/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/XnsJkpjZtF3y/v1/t_f_webp/XnsJkpjZtF3y.png" group-title="Documentari",STARS Film & Secrets
-https://nexoapp.d-dr.com/api/live/stars-film-secrets/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamer.nexotv.it/i/jcVeRC8MWrTh/v1/t_f_webp/jcVeRC8MWrTh.png" group-title="Documentari",Opera legends
-https://nexoapp.d-dr.com/api/live/opera-legends/live.m3u8
 
 #EXTINF:-1 tvg-id="dv.itba33000374g.d093618e" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA33000374G_20230208T013146SQUARE.png_20230208013147.png" group-title="Altre tv", 5-Minuti Creativi
 https://d266mze7uh4wuz.cloudfront.net/playlist/amg02051-amg02051c7-274/playlist.m3u8
