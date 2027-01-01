@@ -34,10 +34,10 @@ https://raievent10-dash-live.akamaized.net/dash/live/664000/raievent10/manifest.
 https://amg01821-amg01821c3-plex-italy-5433.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Altre tv" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2025/11/TMC-TELEMONTE-CARLO.png" tvg-chno="17" channel-number="17",TMC Telemontecarlo
 https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="EuroNews Italia" tvg-id="dv.euronews-it.1ee0cde4" tvg-logo="https://images.pluto.tv/channels/61b86ea479a4390007c6d5fc/colorLogoPNG.png" group-title="Notizie" tvg-chno="18" channel-number="18",EuroNews Italia
-https://amg00882-amg00882c4-wedotv-eu-4536.playouts.now.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 channel-id="IT700005C9" tvg-id="dv.it700005c9.63cfb4c3" tvg-name="Studio Uno" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700005C9_20261013T054248SQUARE.png" group-title="Rai" tvg-chno="19" channel-number="19",Studio Uno
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-js3yow7yn117l.m3u8
+#EXTINF:-1 tvg-name="Iunior TV" tvg-id="iuniortv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxSK2fVTtU2ohPQNyYXZ60B9Mi1d5Jh-9RJsOIrwSFNdhANBDbUVIqTfs3a_tO-k-cPuwAiFhyphenhyphenS62DxhBJM6Rl_ze68IWV6ZM_u3jMoq1dnOBfGYY7we3ztDvdCrzOyuGHD3TyAYKzCxrlXQmhFj-D3h0uBXTcNWTCXj9djMo9tZDoao0TO9zGPvqIHak/w400-h143/Iunior_tv.png" group-title="Bambini e ragazzi" tvg-chno="18" channel-number="18",Iunior TV
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
+#EXTINF:-1 tvg-name="Man-Ga" tvg-id="manga" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/man_ga_logo.png" group-title="Bambini e ragazzi" tvg-chno="19" channel-number="19",MAN-GA
+https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/master.m3u8
 #EXTINF:-1 tvg-name="Mediaset 20" tvg-id="dv.20-it.877b911c" tvg-logo="https://static2.mediasetplay.mediaset.it/mam/2021/03/30/170100285-6e222810-ae86-45c1-ad6d-8804b2f87963.png" tvg-chno="20" channel-number="20" group-title="Mediaset",Mediaset 20
 https://live03-col.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/manifest_hd.mpd
 #EXTINF:-1 tvg-name="Rai 4" tvg-id="dv.rai4-it.9bb6f923" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662992107Logo-Rai4.png" tvg-chno="21" channel-number="21" group-title="Rai",Rai 4
@@ -168,7 +168,7 @@ https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b74
 https://romance-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6193-playout/master.m3u8
 #EXTINF:-1 tvg-id="dv.commedia-rakuten.d7ac11f6" tvg-name="Commedia - Rakuten TV" tvgid="RakutenComedyItRakutenTv.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ4500019R9_20240507T093310SQUARE.png" group-title="Film",Commedia - Rakuten TV
 https://comedy-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6184-playout/master.m3u8
-#EXTINF:-1 tvg-name="Natale - Rakuten TV" channel-id="ITBA14000043B" vg-id="RakutenFamilyItRakutenTv.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600010E0_20251230T031311SQUARE.png" group-title="Film",Natale - Rakuten TV
+#EXTINF:-1 tvg-name="100% Natale - Rakuten TV" channel-id="ITBA14000043B" vg-id="RakutenFamilyItRakutenTv.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600010E0_20251230T031311SQUARE.png" group-title="Film",100% Natale - Rakuten TV
 https://family-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6215-playout/master.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvfilm-it.c4117925" tvg-name="Film - Pluto" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG.png" group-title="Film",Film - Pluto
 https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8
@@ -184,6 +184,12 @@ https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
 https://amg02512-nexodigital-amg02512c2-samsung-it-765.playouts.now.amagi.tv/playlist/amg02512-nexodigital-levitedeglialtri-samsungit/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.adrenaline-movies.3e5d5ac2" tvg-name="Adrenaline Movies" tvgid="RakutenFullMoon.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC11000050E_20250131T145333SQUARE.png" group-title="Film",Adrenaline Movies
 https://2967edc6.wurl.com/4300.m3u8
+#EXTINF:-1 tvg-id="dv.duri-a-morire.64b78aff" tvg-name="Duri a morire" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT500002FD_20240313T074136SQUARE.png" group-title="Film",Duri a morire
+https://amg02512-amg02512c5-samsung-it-2560.playouts.now.amagi.tv/playlist/amg02512-nexodigital-duriamorire-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-id="dv.crime-time.07d1fba6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3600001Q1_20241112T093246SQUARE.png" group-title="Film",Crime Time
+https://amg02512-amg02512c9-samsung-it-5470.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Action Movie Channel" tvg-id="dv.rakutendarkmatteritnew-it.593babd4" tvg-logo="https://image.xumo.com/v1/channels/channel/99992210/600x200.png?type=white_cropped" group-title="Film",Action Movie Channel
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992210
 #EXTINF:-1 tvg-id="dv.alta-tensione.e4faefa2" tvg-name="Alta Tensione" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100001G5_20221109T010605SQUARE.png_20221109010606.png" group-title="Film",Alta Tensione
 https://chili-chili-alta-tensione-1-it.xiaomi.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-id="dv.smile.26f580ae" tvg-name="Smile" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100002ZU_20221214T044958SQUARE.png_20221214044959.png" group-title="Film",Smile
@@ -192,40 +198,32 @@ https://chili-chilibuonumore-1-it.xiaomi.wurl.tv/4300.m3u8
 https://chili-chiliindimenticabili-1-it.xiaomi.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-id="dv.velvet.9e9db140" tvg-name="Velvet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC11000047F_20221012T021058SQUARE.png_20221012021058.png" group-title="Film",Velvet
 https://chili-chilivelvet-1-it.xiaomi.wurl.tv/4300.m3u8
-#EXTINF:-1 tvg-id="dv.duri-a-morire.64b78aff" tvg-name="Duri a morire" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT500002FD_20240313T074136SQUARE.png" group-title="Film",Duri a morire
-https://amg02512-amg02512c5-samsung-it-2560.playouts.now.amagi.tv/playlist/amg02512-nexodigital-duriamorire-samsungit/playlist.m3u8
-#EXTINF:-1 tvg-id="dv.crime-time.07d1fba6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3600001Q1_20241112T093246SQUARE.png" group-title="Film",Crime Time
-https://amg02512-amg02512c9-samsung-it-5470.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="dv.brividy-cinema.4198ab8a" tvg-name="Brividy Cinema" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600001CL_20240423T033448SQUARE.png" group-title="Film",Brividy Cinema
-https://ixmediasrl-serially-1-it.xiaomi.wurl.tv/4300.m3u8
-#EXTINF:-1 tvg-id="dv.cinemalizia.567f8171" tvg-name="Cinemalizia" tvg-logo="https://www.nexostudios.it/wp-content/uploads/2024/10/A_Square476x476malizia.png" group-title="Film",Cinemalizia
-https://amg02512-amg02512c6-samsung-it-5137.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Film Al Femminile - Wedo Movies" tvg-id="dv.itbc4700004eq.a9f28f43" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700004EQ_20230208T013150SQUARE.png_20230208013150.png" group-title="Film",Film Al Femminile - Wedo Movies
 https://amg00735-videosolutionsa-wedomoviesit-ono-c0mvz.amagi.tv/playlist/amg00735-videosolutionsa-wedomoviesit-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.cinemadame.88b76f24" tvg-name="Cinemadame" tvgid="ITBD1400003D0" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1400003D0_20250307T152334SQUARE.png" group-title="Film",Cinemadame
 https://plaionpictures-cinemadame-1-it.samsung.wurl.tv/3000.m3u8
+#EXTINF:-1 channel-id="IT4600001JQ" tvg-id="dv.it4600001jq.62fcb55a" tvg-name="Storie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4600001JQ_20261210T170412SQUARE.png" group-title="Film",Storie
+https://fast-channels-network-soaplatino-1-it.xiaomi.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvlegamiletali-it.cab47edd" tvg-name="Legami Letali" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoPNG.png" group-title="Film",Legami Letali - Pluto
 https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvchristmas-it.0caf1fd6" tvg-name="Pluto TV Christmas" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG.png" group-title="Film",Christmas tutto l'anno - Pluto
 https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
 #EXTINF:-1 tvg-id="dv.it3800001xm.ffb52433" tvg-name="Cine Natale" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3800001XM_20260310T031936SQUARE.png" group-title="Film", Cine Natale
 https://6df924b6.wurl.com/4300.m3u8
-#EXTINF:-1 channel-id="699d87093d5dba980705cca8" tvg-id="699d87093d5dba980705cca8" tvg-name="Film Ancora Più Romantici" tvg-logo="https://images.pluto.tv/channels/699d87093d5dba980705cca8/colorLogoPNG_1777274173528.png" group-title="Film",Film Ancora Più Romantici - Pluto
-https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8
 #EXTINF:-1 tvg-name="Film Christmas Time" tvg-id="" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD3200001VR_20251111T011340SQUARE.png" group-title="Film",Film Christmas Time
-https://amg02512-nexodigital-amg02512c3-samsung-it-766.playouts.now.amagi.tv/playlist/amg02512-nexodigital-cinemaexcelsior-samsungit/playlist.m3u8?ads.did=%&ads.dnt=%&ads.app_domain=%&ads.app_name=%&ads.tc_string=%&ads.coppa=0&ads.ifa_type=%&ads.url=%
+https://amg02512-nexodigital-amg02512c3-samsung-it-766.playouts.now.amagi.tv/playlist/amg02512-nexodigital-cinemaexcelsior-samsungit/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.itba33000238e.cb137f95" tvg-name="Cinema italiano" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA33000238E_20251028T011515SQUARE.png" group-title="Film", Cinema italiano
 https://c4d2cd4a.wurl.com/4300.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvcinemaitaliano-it.20cec6b1" tvg-name="Cinema Italiano" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoPNG.png" group-title="Film",Cinema Italiano - Pluto
 https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
 #EXTINF:-1 tvg-id="6786235bd648bf0008c2780a" tvg-name="Pluto TV Cinema Orientale" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" group-title="Film",Cinema Orientale - Pluto
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
-#EXTINF:-1 tvg-name="CG Grandi Film:  Bollenti spiriti & Co" channel-id="ITBA14000093A-it" tvg-id="RakutenCgCinemaDAutore.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA14000093A_20250624T020603SQUARE.png" group-title="Film",CG - TV
-https://cgentertainment-cgtv-1-it.xiaomi.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-id="dv.alberto-sordi-co.ab9527e2" tvg-name="Alberto Sordi & Co" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100008L4_20260310T031929SQUARE.png" group-title="Film",Alberto Sordi & Co
-https://a862f5d2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1Jpc2F0ZWFsbGl0YWxpYW5hLTFfSExT/playlist.m3u8
+https://2f779aa8.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9SaXNhdGVhbGxpdGFsaWFuYS0xX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.cg-cine-mania.7fa4770a" tvg-name="CG Cine Mania" tvg-logo="https://img.platform.wurl.dev/channel/1551/lg/b25e51/LG-Logo-PNG-100x100_v4.png" group-title="Film",CG Cine Mania
 https://chili-film-sorrisi-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-name="" tvg-logo="https://imgs2.teyuto.tv/upload/o_webp/https://storage.teyuto.tv/logo-company/d7228yNOiKZuzaZchkgT1615900462-lc.jpg" group-title="Film",WeShort
+https://streams2.sofast.tv/ptnr-whaletv/title-WESHORT-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/92c12188-2f72-4f38-8457-b1b914d7075a/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://www.myplustv.it/wp-content/img_Grafics/Logo/LOGO_CINEMA.png" group-title="Film",Plus Cinema
 https://j78dpbnelq5r-hls-live.mariatvcdn.it/plus/50059bd08562eba8f09669ae8d37d28e.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="dv.65253f9881f942000833ccd5.3eef0dc2" tvg-name="Pluto TV Totò" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoPNG.png" group-title="Film",Totò - Pluto
@@ -236,12 +234,16 @@ https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8
 https://mnp-hor.otteravision.com/mnp/hor/hor_720.m3u8
 #EXTINF:-1 tvg-id="dv.cine-paura.93d2789b" tvg-name="Cine paura" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3600005AL_20250722T005609SQUARE.png" group-title="Film",Cine Paura
 https://amg02512-amg02512c7-samsung-it-5138.playouts.now.amagi.tv/playlist/amg02512-nexodigital-comedytime-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-id="dv.brividy-cinema.4198ab8a" tvg-name="Brividy Cinema" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600001CL_20240423T033448SQUARE.png" group-title="Film",Brividy Cinema
+https://ixmediasrl-serially-1-it.xiaomi.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-name="CineAliens" tvg-id="RakutenBizzarroMovies.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA3300024IU_20251013T054509SQUARE.png" group-title="Film",CineAliens
-https://f949e295.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0JpenphcnJvTW92aWVzLTFfSExT/playlist.m3u8
-#EXTINF:-1 tvg-name="Action Movie Channel" tvg-id="dv.rakutendarkmatteritnew-it.593babd4" tvg-logo="https://image.xumo.com/v1/channels/channel/99992210/600x200.png?type=white_cropped" group-title="Film",Action Movie Channel
-https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992210
+https://2f779aa8.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9SaXNhdGVhbGxpdGFsaWFuYS0xX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-name="The Asylum" tvg-id="dv.plutotheasylum-it.269860fe" tvg-logo="https://images.pluto.tv/channels/62e8d5369e48940007fc1dc1/colorLogoPNG.png" group-title="Film",The Asylum - Pluto
 https://jmp2.uk/plu-62e8d5369e48940007fc1dc1.m3u8
+#EXTINF:-1 tvg-name="CG Grandi Film:  Bollenti spiriti & Co" channel-id="ITBA14000093A-it" tvg-id="RakutenCgCinemaDAutore.it" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA14000093A_20250624T020603SQUARE.png" group-title="Film",CG - TV
+https://cgentertainment-cgtv-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-id="dv.cinemalizia.567f8171" tvg-name="Cinemalizia" tvg-logo="https://www.nexostudios.it/wp-content/uploads/2024/10/A_Square476x476malizia.png" group-title="Film",Cinemalizia
+https://amg02512-amg02512c6-samsung-it-5137.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CineWestern" tvg-id="dv.rakutenwesternepeplum-it.c385bcc6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBB20000072M_20260324T035222SQUARE.png" group-title="Film",Cine Peplum
 https://5c8d7c58.wurl.com/4300.m3u8
 #EXTINF:-1 tvg-name="Western Time" tvg-id="dv.western-time.c6991708" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3600004TW_20241016T140557SQUARE.png" group-title="Film",Western Time
@@ -261,7 +263,7 @@ https://jmp2.uk/plu-67b482d52f8d3da5924857c6.m3u8
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992605
 #EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99992603/600x200.png?type=white_cropped" group-title="Serie",Hercules
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992603
-#EXTINF:-1 channel-id="IT4000061Q" tvg-id="dv.it4000061q.ca308577" tvg-name="Un medico in famiglia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4000061Q_20260528T053725SQUARE.png" group-title="Serie",Un medico in famiglia
+#EXTINF:-1 channel-id="IT4000061Q" tvg-id="dv.it4000061q.ca308577" tvg-name="Un medico in famiglia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4000061Q_20260528T053725SQUARE.png" group-title="Rai",Un medico in famiglia
 https://dtnuccdmolce1.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="dv.plutotvserie-it.4aed49bf" tvg-name="Serie" tvg-logo="https://images.pluto.tv/channels/60b9ff2722bfa400072676ef/colorLogoPNG.png" group-title="Serie",Serie - Pluto
 https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
@@ -319,6 +321,8 @@ https://jmp2.uk/plu-65cb76ea11ced70008206b66.m3u8
 https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8
 #EXTINF:-1 tvg-id="dv.plutorenegade-it.5463f924" tvg-logo="https://images.pluto.tv/channels/634926e4b51d2d00077819a2/colorLogoPNG.png" group-title="Serie", Renegade - Pluto
 https://jmp2.uk/plu-634926e4b51d2d00077819a2.m3u8
+#EXTINF:-1 channel-id="IT700005C9" tvg-id="dv.it700005c9.63cfb4c3" tvg-name="Studio Uno" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700005C9_20261013T054248SQUARE.png" group-title="Rai",Studio Uno
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-js3yow7yn117l.m3u8
 
 #EXTINF:-1 tvg-id="dv.plutotvnatura-it.b3352b46" tvg-name="Natura" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoPNG.png" group-title="Documentari", Natura - Pluto
 https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8
@@ -365,10 +369,6 @@ https://jmp2.uk/plu-68adb5853efb41cd97ce413d.m3u8
 https://pingu-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7627-playout/master.m3u8
 #EXTINF:-1 tvg-name="Teletubbies" tvg-id="dv.rakutenwbteletubbies-it.33432530" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT480000143_20250819T032309SQUARE.png" group-title="Bambini e ragazzi", Teletubbies
 https://d2np8lwyhxd27p.cloudfront.net/5.m3u8
-#EXTINF:-1 tvg-name="duckTV" tvg-id="dv.ducktv-it.8618eb0c" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20221214T045010SQUARE.png_20221214045011.png" group-title="Bambini e ragazzi", duckTV
-https://dxvpcwoxxgnqg.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="dv.rakutenbabysharktv-it.03d17918" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/dc09b67f-ecd9-4ef0-81b5-abf2f63ed26e-baby-shark-tv-1643365877.png" group-title="Bambini e ragazzi", Baby Shark TV
-https://newidco-babysharktv-1-eu.rakuten.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="dv.supertoonstv-it.c32d2ae5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD51000010V_20250729T045549SQUARE.png" group-title="Bambini e ragazzi" , SuperToons TV
 https://d1b18rn1fy7w7s.cloudfront.net/feed/samsung/streams/SUPERTOONS_IT/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-id="dv.bejoy-kids.12e8ec26" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy-1.png" group-title="Bambini e ragazzi",Bejoy.kids
@@ -385,8 +385,10 @@ https://jmp2.uk/plu-67f4f99729b03f18cb36647e.m3u8
 https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
 #EXTINF:-1 tvg-id="dv.plutoteenagemutantninjaturtles-it.5f787a51" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" group-title="Bambini e ragazzi", Teenage Mutant Ninja Turtles - Pluto
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
-#EXTINF:-1 channel-id="63eb82e24e83e70008ab735f" tvg-id="dv.63eb82e24e83e70008ab735f.843f6f25" tvg-chno="615" tvg-logo="https://images.pluto.tv/channels/63eb82e24e83e70008ab735f/colorLogoPNG.png" group-title="Bambini e ragazzi", Yu-Gi-Oh! - Pluto
+#EXTINF:-1 channel-id="63eb82e24e83e70008ab735f" tvg-id="dv.63eb82e24e83e70008ab735f.843f6f25" tvg-logo="https://images.pluto.tv/channels/63eb82e24e83e70008ab735f/colorLogoPNG.png" group-title="Bambini e ragazzi", Yu-Gi-Oh! - Pluto
 https://jmp2.uk/plu-63eb82e24e83e70008ab735f.m3u8
+#EXTINF:-1 tvg-id="dv.yu-gi-oh.b44c85e8" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700007M3_20250408T021512SQUARE.png" group-title="Bambini e ragazzi",Yu-Gi-Oh!
+https://amg01796-amg01796c17-rlaxx-gb-7483.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh3it-rlaxxgb/playlist.m3u8
 #EXTINF:-1 channel-id="62bc1f502b70e3000706298e" tvg-id="PlutoSouthPark.it" tvg-logo="https://images.pluto.tv/channels/62bc1f502b70e3000706298e/colorLogoPNG.png" group-title="Serie", South Park - Pluto
 https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8
 #EXTINF:-1 channel-id="65b90daed77d450008a43345" tvg-id="dv.65b90daed77d450008a43345.e65413ee" tvg-logo="https://images.pluto.tv/channels/65b90daed77d450008a43345/colorLogoPNG.png" group-title="Bambini e ragazzi" , Anime - Pluto
@@ -399,6 +401,10 @@ https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
 https://daiconnect.com/live/hls/tvup/rk-planetajuniorit/index.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT1200004E6_20260505T040002SQUARE.png" tvg-id="dv.h2o-friends.b2b6692d" group-title="Bambini e ragazzi",H2O & friends
 https://amg00771-amg00771c22-amgplt0148.playout.now3.amagi.tv/kochmedia-h2oandfriends-001/1080p-ita/index.m3u8
+#EXTINF:-1 tvg-name="duckTV" tvg-id="dv.ducktv-it.8618eb0c" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20221214T045010SQUARE.png_20221214045011.png" group-title="Bambini e ragazzi", duckTV
+https://dxvpcwoxxgnqg.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="dv.rakutenbabysharktv-it.03d17918" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/dc09b67f-ecd9-4ef0-81b5-abf2f63ed26e-baby-shark-tv-1643365877.png" group-title="Bambini e ragazzi", Baby Shark TV
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="dv.612375086abc84000738fc03.7c69bb5a" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3200005F4_20250527T014834SQUARE.png" group-title="Bambini e ragazzi", Inazuma Eleven Collection
 https://minerva-pictures-inazumaelevengo-1-it.plex.wurl.tv/4300.m3u8
 
@@ -414,10 +420,6 @@ https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7FEED01/DASH/Live.mpd
 https://d15umi5iaezxgx.cloudfront.net/AGENZIE/HLS/Live.m3u8
 #EXTINF:-1 tvg-name="Club TV" tvg-id="il61" tvg-logo="https://www.grupposciscione.it/wp-content/uploads/2025/07/IL-61-CANALE.png"  group-title="Altre tv",Club TV
 https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
-#EXTINF:-1 tvg-name="Iunior TV" tvg-id="iuniortv" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Iunior%20TV" group-title="Bambini e ragazzi",Iunior TV
-https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
-#EXTINF:-1 tvg-name="Man-Ga" tvg-id="manga" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/man_ga_logo.png" group-title="Bambini e ragazzi",MAN-GA
-https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/master.m3u8
 #EXTINF:-1 tvg-name="Anime Channel" tvg-id="" tvg-logo="https://youhbbtv.com/images/chnl/ANIME%20CHANNEL.jpg" group-title="Bambini e ragazzi",Anime Channel (Coming soon)
 https://host1.momentotv.live:28443/hls/animechannel/index.m3u8
 #EXTINF:-1 tvg-name="EURO TV" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=EURO%20TV" group-title="Altre tv",EURO TV
@@ -432,10 +434,14 @@ https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 https://qvcit-live5.akamaized.net/hls/live/20001203/livestreamqvcit01cln/1/720p.m3u8
 #EXTINF:-1 tvg-logo="https://www.weddingtv.it/wp-content/uploads/2021/12/weddingtv_logo_black.png" group-title="Altre tv",Wedding TV
 https://604e46ac2bdee.streamlock.net:1936/marcorenzi/marcorenzi/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://8da6b7972c.clvaw-cdnwnd.com/be7080dae791f33bfe816c65a7e8b2d9/200000052-b0c44b0c46/700/sposi%20tv%20logo%20trasoarente.webp" group-title="Altre tv",Sposi TV
+#EXTINF:-1 tvg-logo="https://8da6b7972c.clvaw-cdnwnd.com/be7080dae791f33bfe816c65a7e8b2d9/200000052-b0c44b0c46/700/sposi%20tv%20logo%20trasoarente.webp" group-title="Altre tv",Sposi TV (offline)
 https://stream10.xdevel.com/video4s978704-3076/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="EuroNews Italia" tvg-id="dv.euronews-it.1ee0cde4" tvg-logo="https://images.pluto.tv/channels/61b86ea479a4390007c6d5fc/colorLogoPNG.png" group-title="Notizie",EuroNews Italia
+https://amg00882-amg00882c4-wedotv-eu-4536.playouts.now.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="Giornale Radio Tv" channel-id="ITBB5000002N0" tvg-id="dv.itbb5000002n0.c0ff10e0" tvg-logo="https://giornaleradio.fm/wp-content/uploads/2023/03/Giornale-Radio-logo-2-1.png" group-title="Notizie",Giornale Radio Tv
 https://5f204aff97bee.streamlock.net/GR_tv/livestream/chunklist_w1819045153.m3u8
+#EXTINF:-1,Senato tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Senato%20TV" TV
+https://senato-live.morescreens.com/SENATO_1_001/1080p/chunklist.m3u8
 #EXTINF:-1 tvg-name="Class CNBC" tvg-id="dv.class-cnbc-it.218daddf" tvg-logo="https://guidatv.sky.it/logo/433classcnbc_Light_Fit.png?checksum=5d79825c-e37a-4e81-8e9a-69ea5593279e?tr=n-logo_80" group-title="Notizie",Class CNBC
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
 #EXTINF:-1 tvg-name="Zerouno Tv News" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Zerouno%20Tv%20News" group-title="Notizie",Zerouno Tv News
@@ -646,16 +652,16 @@ https://live02-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Mediaset 20 HD" tvg-id="dv.20-it.877b911c" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/20mediaset.png" tvg-chno="520" channel-number="520" group-title="Mediaset",Mediaset 20 (hls)
 https://live02-col.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Rai 1" tvg-id="dv.rai1-it.3f79da6d" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473661951374Logo-Rai1.png" tvg-chno="" channel-number="" group-title="Rai",Rai 1 HbbTV
-#KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c1154541d7175f35bbf9915a70749a95:509eaff482371aa0164f6fb9c9b832ec
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=hbbtv
 #EXTINF:-1 tvg-name="Rai 1" tvg-id="dv.rai1-it.3f79da6d" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473661951374Logo-Rai1.png" tvg-chno="" channel-number="" group-title="Rai",Rai 1 mdp
+#EXTVLCOPT:http-user-agent=Mozzilla
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c1154541d7175f35bbf9915a70749a95:509eaff482371aa0164f6fb9c9b832ec
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiuno1_dash/dash/manifest.mpd
 #EXTINF:-1 tvg-name="Rai 2" tvg-id="dv.rai2-it.9ff87f5f" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662585214Logo-Rai2.png" tvg-chno="" channel-number="" group-title="Rai",Rai 2 HbbTV
-#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-user-agent=Mozzilla
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9d6230eb6bea5babb0720bdee82485c1:e95577bd61616d760b5d4c259fdcad46
 https://raidue1-dash-live.akamaized.net/dash/live/662448/raidue1/manifest.mpd
@@ -663,37 +669,37 @@ https://raidue1-dash-live.akamaized.net/dash/live/662448/raidue1/manifest.mpd
 https://raiquattro1-dash-live.akamaized.net/dash/live/663977/raiquattro1/manifest.mpd
 #EXTINF:-1 tvg-name="Rai News 24 HD" tvg-id="dv.rainews24-it.970cce36" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RaiNews%2024%20%28dash%29" tvg-chno="" group-title="Notizie",RaiNews 24 (dash)
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/dash/manifest.mpd
-#EXTINF:-1 tvg-name="Rai 3" tvg-id="dv.rai3-it.a817d204" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662801274Logo-Rai3.png" group-title="Rai",Rai 3 (hls)
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.22K557
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309566388_1579882215002_rai-premium.png" tvg-id="dv.raipremium-it.0459cbba" group-title="Rai",rai premium 720p raiway
+#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309566388_1579882215002_rai-premium.png" tvg-id="dv.raipremium-it.0459cbba" group-title="Rai",Rai Premium 720p raiway
 https://raipremium1-push.cdn.netrw.it/rai/dash/live/raipremium/manifest.mpd
-#EXTINF:-1 tvg-name="Rai Premium" tvg-id="dv.raipremium-it.0459cbba" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309566388_1579882215002_rai-premium.png" group-title="Rai" mediapolis="746992",Rai Premium hls
+#EXTINF:-1 tvg-name="Rai Premium" tvg-id="dv.raipremium-it.0459cbba" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309566388_1579882215002_rai-premium.png" group-title="Rai" mediapolis="746992",Rai Premium (hls)
 https://raipremium3-live.akamaized.net/hls/live/2018013/raipremium3/raipremium3/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309933509_1579882457761_rai-movie.png" tvg-id="dv.raimovie-it.9afc9bf9" group-title="Rai",rai movie HbbTV akamai
+#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309933509_1579882457761_rai-movie.png" tvg-id="dv.raimovie-it.9afc9bf9" group-title="Rai",Rai movie HbbTV akamai
 https://raimovie1-dash-live.akamaized.net/dash/live/663983/raimovie1/manifest.mpd
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637322377457_logo-rai5.png" tvg-id="dv.rai5-it.17d2fce4" group-title="Rai",rai 5 HbbTV raiway
+#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637322377457_logo-rai5.png" tvg-id="dv.rai5-it.17d2fce4" group-title="Rai",Rai 5 HbbTV raiway
 https://raicinque1-push.cdn.netrw.it/rai/dash/live/rai5/manifest.mpd
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raiyoyo.png" tvg-id="dv.raiyoyo-it.2bad80dd" group-title="Rai",rai yoyo HbbTV raiway
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raiyoyo.png" tvg-id="dv.raiyoyo-it.2bad80dd" group-title="Rai",Rai yoyo HbbTV raiway
 https://raiyoyo1-push.cdn.netrw.it/rai/dash/live/raiyoyo/manifest.mpd
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raigulp.png" group-title="Rai",rai gulp HbbTV ak
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raigulp.png" tvg-id="dv.rai-gulp.d4624762" group-title="Rai",Rai gulp HbbTV akamai
 https://raigulp1-dash-live.akamaized.net/dash/live/663985/raigulp1/manifest.mpd
 #EXTINF:-1 tvg-logo="https://api.superguidatv.it/v1/channels/230/logo?width=120&theme=dark" tvg-id="dv.italiana.87753b88" group-title="Rai",Italiana HbbTV raiway
 https://raiscuola1-push.cdn.netrw.it/rai/dash/live/raiscuola/manifest.mpd
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raistoria.png" tvg-id="dv.raistoria-it.c0aa556f" group-title="Rai",rai storia HbbTV raiway
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raistoria.png" tvg-id="dv.raistoria-it.c0aa556f" group-title="Rai",Rai storia HbbTV raiway
 https://raistoria1-push.cdn.netrw.it/rai/dash/live/raistoria/manifest.mpd
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raisport+hd.png" tvg-id="dv.raisport-it.e37d1c70" group-title="Rai",rai sport HbbTV raiway
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raisport+hd.png" tvg-id="dv.raisport-it.e37d1c70" group-title="Rai",Rai sport HbbTV raiway
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dafa5c04201f59fa9a022dae97b0af7e:8bfa33d706bca7135d150bb3d4fa4388
 https://raisport1-push.cdn.netrw.it/rai/dash/live/raisport/manifest.mpd
 #EXTINF:-1 tvg-name="Rai Play" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20Play%20%28eventi%29" group-title="Rai" mediapolis="4761838",Rai Play (eventi)
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://raigeneric5-live.akamaized.net/hls/live/619177/raigeneric5/raigeneric5/generic5_2400/chunklist.m3u8
 #EXTINF:-1 tvg-name="RaiPlay 2 (eventi)" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RaiPlay%202%20%28eventi%29" group-title="Rai" mediapolis="4752979",RaiPlay 2 (eventi)
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay2/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-name="RaiPlay 3 (eventi)" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=RaiPlay%203%20%28eventi%29" group-title="Rai" mediapolis="4761993",RaiPlay 3 (eventi)
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay3/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-name="Rai generico" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20generic1" group-title="Rai" medapolis="4118",Rai generic1
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raigeneric1/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-name="Rai generico" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20generic3" group-title="Rai",Rai generic3
 #EXTVLCOPT:http-user-agent=rainet/4.0.8 (Linux;Android 14) ExoPlayerLib/2.18.0 #https://raigeneric3-dash-live.akamaized.net/dash/live/663989/raigeneric3/manifest.mpd
@@ -703,17 +709,26 @@ https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raigeneric3/hls/playlist_mo.m
 #EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.22K557
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=tizen
 #EXTINF:-1 tvg-name="RaiPlaySport 1" tvg-id="" tvg-logo="https://www.raiplay.it/dl/img/2024/04/30/1714492163377_Canale3x.png" group-title="Rai" mediapolis="5569668",RaiPlaySport 1
-https://raievent1-live.akamaized.net/hls/live/619178/raievent1/raievent1/raievent1_2400/chunklist.m3u8
+https://raiplaysportuno1-push.cdn.netrw.it/rai/dash/live/raiplaysport1/manifest.mpd
 #EXTINF:-1 tvg-name="RaiPlaySport 2" tvg-id="" tvg-logo="https://www.raiplay.it/dl/img/2024/04/30/1714492217998_Canale%20non-optimized3x.png" group-title="Rai" mediapolis="4061955",RaiPlaySport 2
-https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raievent4_2400/chunklist.m3u8
+https://raiplaysportdue1-push.cdn.netrw.it/rai/dash/live/raiplaysport2/manifest.mpd
 #EXTINF:-1 tvg-name="RaiPlaySport 3" tvg-id="" tvg-logo="https://www.raiplay.it/dl/img/2024/04/30/1714492239159_Canale3x.png" group-title="Rai" mediapolis="4061933",RaiPlaySport 3
-https://raievent3-dash-live.akamaized.net/dash/live/663998/raievent3/manifest.mpd
+https://raiplaysporttre1-push.cdn.netrw.it/rai/dash/live/raiplaysport3/manifest.mpd
 #EXTINF:-1 tvg-name="Rai test1" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20test1" group-title="Rai",Rai test1
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/test1/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-name="Rai test2" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20test2" group-title="Rai" mediapolis="24268",Rai test2
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/test2/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-name="Rai test3" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20test3" group-title="Rai",Rai test3
+#EXTVLCOPT:http-user-agent=Mozzilla
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/test3/hls/playlist_mo.m3u8
+#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20event%201%2A" group-title="Rai",Rai event 1*
+https://raievent1-live.akamaized.net/hls/live/619178/raievent1/raievent1/raievent1_2400/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20event%203%2A" group-title="Rai",Rai event 3*
+https://raievent3-dash-live.akamaized.net/dash/live/663998/raievent3/manifest.mpd
+#EXTINF:-1 tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Rai%20event%204%2A" group-title="Rai",Rai event 4*
+https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raievent4_2400/chunklist.m3u8
 #EXTINF:-1 tvg-name="LIVE 1" tvg-id="" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/cu/v3/aHR0cHM6Ly9zdGF0aWMyLm1lZGlhc2V0cGxheS5tZWRpYXNldC5pdC9tYW0vMjAyMy8wOS8wOC8xMzIxMjQ3MzgtNWNkNzY1NWQtOWNlZi00YzI3LTg5YTctMTYyYThkNmYxNzk2LnBuZw/editorial_image_channel_logo/80/80?r=2" tvg-chno="" group-title="Mediaset",GFVIP Regia 1
 https://live02-col.msf.cdn.mediaset.net/live/ch-b7/b7-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="LIVE 2" tvg-id="" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/cu/v3/aHR0cHM6Ly9zdGF0aWMyLm1lZGlhc2V0cGxheS5tZWRpYXNldC5pdC9tYW0vMjAyMy8wOS8wOC8xMzIwNDUwNTAtMDU3NDA4ZmUtODI5YS00ZDQ3LWJkYzktYWRhODBhNjg1ZGI5LnBuZw/editorial_image_channel_logo/80/80?r=2" tvg-chno="" group-title="Mediaset",GFVIP Regia 2
@@ -724,38 +739,12 @@ https://live02-col.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/index.m3u8
 https://live02-col.msf.cdn.mediaset.net/live/ch-b1/b1-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Mediaset b2" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Mediaset%20b2" tvg-chno="" group-title="Mediaset",Mediaset b2
 https://live02-col.msf.cdn.mediaset.net/live/ch-b2/b2-clr.isml/index.m3u8
-#EXTINF:-1 tvg-name="Mediaset b3" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Mediaset%20b3" tvg-chno="" group-title="Mediaset",Mediaset b3
+#EXTINF:-1 tvg-name="Mediaset b3" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Mediaset%20b3%20%28Senato%20TV%20e" tvg-chno="" group-title="Mediaset",Mediaset b3 (Senato TV ecc..)
 https://live02-col.msf.cdn.mediaset.net/live/ch-b3/b3-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Diretta" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Diretta" group-title="Mediaset",Diretta
 https://live02-col.msf.cdn.mediaset.net/live/ch-b4/b4-clr.isml/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473661951374Logo-Rai1.png" tvg-name="Rai 1 720p" tvg-id="dv.rai1-it.3f79da6d" group-title="Connessioni a giga", Rai 1
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662585214Logo-Rai2.png" tvg-name="Rai 2 720p" tvg-id="dv.rai2-it.9ff87f5f" group-title="Connessioni a giga", Rai 2
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7
-#EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662801274Logo-Rai3.png" tvg-name="Rai 3 720p" tvg-id="dv.rai3-it.a817d204" group-title="Connessioni a giga", Rai 3
-https://raisportdue3-live.akamaized.net/hls/live/2018009/raisportdue3/raisportdue3/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/r4.png" tvg-name="Rete 4" tvg-id="dv.rete-4-it.bfb9abf8" group-title="Connessioni a giga", Rete 4
-https://live03-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/manifest_sd.mpd
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/c5.png" tvg-name="Canale 5" tvg-id="dv.canale-5-it.b8e12e70" group-title="Connessioni a giga", Canale 5
-https://live03-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/manifest_sd.mpd
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/i1.png" tvg-name="Italia 1" tvg-id="dv.italia-1-it.1f8cae2c" group-title="Connessioni a giga", Italia 1
-https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest_sd.mpd
-#EXTINF:-1 tvg-logo="https://guidatv.sky.it/logo/260tv8hd_Light_Fit.png?checksum=938addc1e1adaac5be9fdf942d4c7f25?tr=n-logo_80" tvg-name="TV8" tvg-id="dv.tv8-hd-it.6088dda3" group-title="Connessioni a giga", TV8 SD
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
-#EXTINF:-1 tvg-name="Mediaset 20" tvg-id="dv.20-it.877b911c" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/20mediaset.png" group-title="Connessioni a giga",Mediaset 20
-https://live03-col.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/manifest_sd.mpd
-#EXTINF:-1 tvg-name="Rai 4 720p" tvg-id="dv.rai4-it.9bb6f923" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662992107Logo-Rai4.png" tvg-chno="121" group-title="Connessioni a giga", Rai 4
-https://raiquattro3-live.akamaized.net/hls/live/2018003/raiquattro3/raiquattro3/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://guidatv.sky.it/logo/120cielo_Light_Fit.png?checksum=0e2ccaf0-752f-44f6-b273-9aad1e4edadf?tr=n-logo_80" tvg-name="Cielo" tvg-id="dv.cielo-it.c951354a" group-title="Connessioni a giga", Cielo SD
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
-#EXTINF:-1 tvg-name="Rai Gulp" tvg-id="dv.raigulp-it.b19697b9" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raigulp.png" tvg-chno="542" group-title="Connessioni a giga", Rai Gulp SD
-https://raigulp2-dash-live.akamaized.net/dash/live/663984/raigulp2/manifest.mpd
-#EXTINF:-1 tvg-name="Rai YoYo" tvg-id="dv.raiyoyo-it.2bad80dd" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raiyoyo.png" tvg-chno="543" group-title="Connessioni a giga", Rai YoYo SD
-https://raiyoyo2-dash-live.akamaized.net/dash/live/663946/raiyoyo2/manifest.mpd
 #EXTINF:-1 tvg-name="TT-TELETUTTO BS" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=TT-TELETUTTO%20BS" tvg-chno="" group-title="Altre tv", TT-TELETUTTO BS
 https://streamcdng10-3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S55287570/tq6PELOcQoAf/playlist.m3u8
 #EXTINF:-1 tvg-name="Radiodueindie" tvg-id="" tvg-logo="https://placehold.co/256x256/202020/FFFFFF.png?text=Radiodueindie" group-title="Radio", Radiodueindie
@@ -837,51 +826,18 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://guidatv.sky.it/logo/407la7hd_Light_Fit.png?checksum=d9bcc8bf-703c-4d33-823d-5171697fe8a5?tr=n-logo_80" tvg-id="dv.la7-hd-it.4d7d76b6" group-title="Estero" tvg_logo="",LA7 HD
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/20mediaset.png" tvg-id="dv.20-it.877b911c" group-title="Estero",Mediaset 20 HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-https://link.api.eu.theplatform.com/s/PR1GhC/GZdCk7hhCCLE
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/iris.png" tvg-id="dv.iris-it.ad21a5b8" group-title="Estero",Iris HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/IWG_9KyBx_Sp
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/i2.png" tvg-id="dv.italia-2-it.80d30d6b" group-title="Estero",Italia 2 HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/ZX_ao7M9ynGl
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/la5.png" tvg-id="dv.la-5-it.bfee058e" group-title="Estero",La5 HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/OoDKKSiw4eha
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/ts.png" tvg-id="dv.27-twentyseven-it.91217bde" group-title="Estero",27 HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/tzPuEawCE8e4
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/focus.png" tvg-id="dv.focus-it.746fde42" group-title="Estero",Focus HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/O_xPhNCEQLuL
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/topcrime.png" tvg-id="dv.top-crime-it.4fb10b54" group-title="Estero",TOPCrime HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/HObh2oiFcSME
 #EXTINF:-1 tvg-id="RaiWorldPremium.it" tvg-logo="https://d1lnjfyey7pbh6.cloudfront.net/content/1687937411694-rai-world.png" group-title="Estero",RAI World Premium
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/kb.png" tvg-id="dv.boing-it.78458d71" group-title="Estero",Boing HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/EoaTi__ShLVF
 #EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/kb.png" tvg-id="dv.boing-it.78458d71" group-title="Estero",Boing 30fps
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/la.png" tvg-id="dv.cartoonito-it.098743ca" group-title="Estero",Cartoonito HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/2gLXeKWBkATm
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raiyoyo.png" tvg-id="dv.rai-yoyo.e1a3725d" group-title="Estero",Rai YoYo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://dtil.tmsimg.com/assets/s102112_ll_h15_ab.png?w=360&h=270" tvg-id="dv.raiscuola-it.3270e9e9" group-title="Estero",Rai Scuola Europa
+#EXTINF:-1 tvg-logo="https://api.superguidatv.it/v1/channels/230/logo?width=120&theme=dark" tvg-id="dv.italiana.87753b88" group-title="Estero",Italiana Europa
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/raistoria.png" tvg-id="dv.raistoria-it.c0aa556f" group-title="Estero",Rai Storia Europa
 https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/extra.png" tvg-id="dv.mediaset-extra-it.1b280759" group-title="Estero",Mediaset Extra HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/RpIYZbFXFFK3
 #EXTINF:-1 tvg-name="TGCOM24" tvg-id="dv.tgcom-it.7d360ee2" tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/tgcom.png" group-title="Estero", TGCOM24
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
-#EXTINF:-1 tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/tgcom.png" tvg-id="dv.tgcom-it.7d360ee2" group-title="Estero",TGCOM24 HD Europa
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://link.api.eu.theplatform.com/s/PR1GhC/v79XAXXlVZqO
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/rainews24.png" tvg-id="dv.rainews24-it.970cce36" group-title="Estero",RAI News 24 Europa HD
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:-1 tvg-name="RaiItalia.it" tvg-id="" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/1814/CH_LOGO/160/160/0/0/668028540729.png" group-title="Estero", Rai Italia Australia
